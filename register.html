@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for an Ironwood Fitness membership and compare plans.">
+    <title>Ironwood Fitness | Membership Registration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Francois+One&amp;family=Roboto+Slab:wght@100..900&amp;display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <!-- Shared brand header appears on all pages. -->
+        <header>
+            <a class="brand" href="index.html" aria-label="Ironwood Fitness home">
+                <img src="images/logo.svg" alt="Ironwood Fitness logo" class="logo">
+                <span>IRONWOOD FITNESS CLUB</span>
+            </a>
+            <p class="tagline">Build strength. Find your people.</p>
+        </header>
+        <!-- Membership is the active item in the shared navigation. -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">About Us</a></li>
+                <li><a class="active" href="register.html" aria-current="page">Membership</a></li>
+                <li><a href="creativity.html">Workout of the Day</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <h1>Start your next chapter</h1>
+                <img src="images/classes.webp" alt="Group of fitness members training together in a bright gym">
+                <p>Choose a plan and tell us about your goals. Membership eligibility is for ages 16–100.</p>
+            </section>
+
+            <!-- Every form control is grouped and labeled for accessibility. -->
+            <section aria-labelledby="registration-heading">
+                <h2 id="registration-heading">Membership registration</h2>
+                <form id="registration-form" novalidate>
+                    <fieldset>
+                        <legend>Your details</legend>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="full-name">Full name</label>
+                                <input id="full-name" name="fullName" type="text" autocomplete="name" required aria-describedby="full-name-error">
+                                <p class="error" id="full-name-error"></p>
+                            </div>
+                            <div class="field">
+                                <label for="email">Email address</label>
+                                <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+                                <p class="error" id="email-error"></p>
+                            </div>
+                            <div class="field">
+                                <label for="phone">Phone number</label>
+                                <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-error">
+                                <p class="hint">Enter a 10-digit number, optionally with +1.</p>
+                                <p class="error" id="phone-error"></p>
+                            </div>
+                            <div class="field">
+                                <label for="age">Age</label>
+                                <input id="age" name="age" type="number" min="16" max="100" step="1" required aria-describedby="age-error">
+                                <p class="hint">Members must be 16–100 years old.</p>
+                                <p class="error" id="age-error"></p>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Membership and fitness goals</legend>
+                        <div class="form-grid">
+                            <div class="field full">
+                                <label for="membership">Choose a membership</label>
+                                <select id="membership" name="membership" required aria-describedby="membership-error">
+                                    <option value="">Select a plan</option>
+                                    <option value="day-pass">Day Pass — $15</option>
+                                    <option value="basic">Basic — $29/month</option>
+                                    <option value="plus">Plus — $49/month</option>
+                                    <option value="all-access">All Access — $69/month</option>
+                                    <option value="annual">Annual — $499/year</option>
+                                </select>
+                                <p class="error" id="membership-error"></p>
+                            </div>
+                            <div class="field full">
+                                <label for="goals">Fitness goals</label>
+                                <textarea id="goals" name="goals" required minlength="10" aria-describedby="goals-error" placeholder="Tell us what you hope to work toward (at least 10 characters)."></textarea>
+                                <p class="error" id="goals-error"></p>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Getting started</legend>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="start-date">Preferred start date</label>
+                                <input id="start-date" name="startDate" type="date" required aria-describedby="start-date-error">
+                                <p class="error" id="start-date-error"></p>
+                            </div>
+                            <div class="field">
+                                <label for="emergency-contact">Emergency contact name and phone</label>
+                                <input id="emergency-contact" name="emergencyContact" type="text" required aria-describedby="emergency-contact-error" placeholder="Name — phone number">
+                                <p class="error" id="emergency-contact-error"></p>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Agreement</legend>
+                        <div class="check-row">
+                            <input id="terms" name="terms" type="checkbox" required aria-describedby="terms-error">
+                            <label for="terms">I agree to the membership terms and cancellation policy.</label>
+                        </div>
+                        <p class="error" id="terms-error"></p>
+                    </fieldset>
+                    <button type="submit">Join Now</button>
+                    <p id="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section aria-labelledby="plans-heading">
+                <h2 id="plans-heading">Membership plans</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">Inclusions</th><th scope="col">Cancellation policy</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Day Pass</th><td>$15/day</td><td>One-day gym and locker access</td><td>Non-refundable; valid on selected date</td></tr>
+                            <tr><th scope="row">Basic</th><td>$29/month</td><td>Gym floor access during staffed hours</td><td>Cancel anytime; no fee after current billing period</td></tr>
+                            <tr><th scope="row">Plus</th><td>$49/month</td><td>24/7 gym access and two group classes monthly</td><td>Cancel anytime; no fee after current billing period</td></tr>
+                            <tr><th scope="row">All Access</th><td>$69/month</td><td>24/7 access, unlimited classes, and one guest pass monthly</td><td>Cancel anytime; no fee after current billing period</td></tr>
+                            <tr><th scope="row">Annual</th><td>$499/year</td><td>All Access benefits for 12 months</td><td>Cancel within 14 days for full refund; non-refundable afterward</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <section class="credits" aria-label="Image credits">
+                    <h2>Image Credits</h2>
+                    <p>classes.webp — Photo by <a href="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" target="_blank" rel="noopener">Jonathan Borba</a> on Unsplash (Unsplash License).</p>
+                </section>
+            </section>
+        </main>
+
+        <!-- Shared footer is identical across all three pages. -->
+        <footer>
+            <p>&copy; 2026 Ironwood Fitness. All Rights Reserved.</p>
+            <p><a href="tel:+12125550148">(212) 555-0148</a> | <a href="mailto:hello@ironwoodfitness.example">hello@ironwoodfitness.example</a></p>
+        </footer>
+    </div>
+</body>
+</html>

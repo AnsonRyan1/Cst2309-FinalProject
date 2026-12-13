@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate a random gym workout with the Ironwood Fitness Workout of the Day.">
+    <title>Ironwood Fitness | Workout of the Day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Francois+One&amp;family=Roboto+Slab:wght@100..900&amp;display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <!-- Shared brand header appears on all pages. -->
+        <header>
+            <a class="brand" href="index.html" aria-label="Ironwood Fitness home">
+                <img src="images/logo.svg" alt="Ironwood Fitness logo" class="logo">
+                <span>IRONWOOD FITNESS CLUB</span>
+            </a>
+            <p class="tagline">Build strength. Find your people.</p>
+        </header>
+        <!-- This page's navigation item is highlighted as active. -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">About Us</a></li>
+                <li><a href="register.html">Membership</a></li>
+                <li><a class="active" href="creativity.html" aria-current="page">Workout of the Day</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="workout-card" aria-labelledby="workout-heading">
+                <h1 id="workout-heading">Workout of the Day</h1>
+                <p>Choose the button below to randomly receive a complete gym workout. Adjust repetitions for your experience level and stop if you feel pain.</p>
+                <img src="images/workout.webp" alt="Athlete performing strength training in a gym">
+                <button id="workout-button" type="button">Generate Today's Workout</button>
+                <h2 id="workout-result" aria-live="polite">Your workout will appear here.</h2>
+                <section class="credits" aria-label="Image credits">
+                    <h2>Image Credits</h2>
+                    <p>workout.webp — Photo by <a href="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=85" target="_blank" rel="noopener">Danielle Cerullo</a> on Unsplash (Unsplash License).</p>
+                </section>
+            </section>
+        </main>
+
+        <!-- Shared footer is identical across all three pages. -->
+        <footer>
+            <p>&copy; 2026 Ironwood Fitness. All Rights Reserved.</p>
+            <p><a href="tel:+12125550148">(212) 555-0148</a> | <a href="mailto:hello@ironwoodfitness.example">hello@ironwoodfitness.example</a></p>
+        </footer>
+    </div>
+</body>
+</html>
